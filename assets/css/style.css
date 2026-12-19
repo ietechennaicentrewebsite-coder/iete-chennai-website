@@ -119,7 +119,7 @@ strong{color:var(--ink)}
   .navbar .wrap{flex-wrap:wrap}
   .nav-toggle{display:flex}
   .navbar ul{flex-direction:column;max-height:0;overflow:hidden;transition:max-height .3s var(--ease)}
-  .navbar ul.is-open{max-height:640px}
+  .navbar ul.is-open{max-height:640px;max-height:calc(100dvh - 5rem);overflow-y:auto}
   .navbar a{border-bottom:0;border-left:3px solid transparent;padding:.75rem .2rem}
   .navbar a[aria-current="page"]{border-left-color:#c8a95a}
   .navbar li + li a{border-top:1px solid rgba(255,255,255,.12)}
@@ -420,6 +420,12 @@ main{animation:pageIn .34s var(--ease) both}
 /* ------------------------------------------------- gallery: event albums */
 .jump{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;margin:0 0 2.2rem;padding:.75rem 0;border-top:1px solid var(--rule-lt);border-bottom:1px solid var(--rule-lt);font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
 .jump a{color:var(--navy)}
+
+/* ----------------------------------------------------- directory */
+.directory .block[id],.event[id]{scroll-margin-top:4rem}
+.directory-list{columns:24rem 2;column-gap:3rem;padding-inline-start:2rem}
+.directory-list li{break-inside:avoid;margin:0;padding:.4rem 0;border-bottom:1px solid var(--rule-lt)}
+.directory-list li::marker{color:var(--grey);font-variant-numeric:tabular-nums}
 .albums{display:grid;gap:2.6rem}
 .album-head{margin-bottom:.85rem}
 .album-date{margin:0 0 .15rem;font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--brick)}
