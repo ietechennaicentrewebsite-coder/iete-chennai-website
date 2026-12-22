@@ -491,3 +491,8 @@ main{animation:pageIn .34s var(--ease) both}
   .newsletter-topics{columns:1}
   .newsletter-viewer{height:70vh;min-height:420px}
 }
+
+.newsletter-archive-item{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding:1.2rem 1.4rem;border:1px solid var(--rule);background:var(--sand)}
+.newsletter-archive-item h3{margin:.15rem 0;font-family:var(--serif);font-size:1.2rem}
+.newsletter-archive-item p{margin:.2rem 0}
+@media(max-width:600px){.newsletter-archive-item{align-items:flex-start;flex-direction:column}}
