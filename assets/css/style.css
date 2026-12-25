@@ -496,3 +496,13 @@ main{animation:pageIn .34s var(--ease) both}
 .newsletter-archive-item h3{margin:.15rem 0;font-family:var(--serif);font-size:1.2rem}
 .newsletter-archive-item p{margin:.2rem 0}
 @media(max-width:600px){.newsletter-archive-item{align-items:flex-start;flex-direction:column}}
+
+.newsletter-archive-item + .newsletter-archive-item{margin-top:.75rem}
+
+/* Historical posters vary in shape. Show the whole invitation in each thumbnail. */
+.event-archive-year{border:1px solid var(--rule);background:var(--sand);margin-top:.75rem}
+.event-archive-year summary{padding:.8rem 1rem;cursor:pointer;color:var(--navy);font-weight:700}
+.event-archive-year summary span{margin-left:.35rem;font-weight:400}
+.event-archive-year .events{border-top:1px solid var(--rule);background:var(--paper);padding:1rem}
+.event-archive .poster img{aspect-ratio:4/3;object-fit:contain}
+.event-archive .event h3{margin-top:.4rem}
